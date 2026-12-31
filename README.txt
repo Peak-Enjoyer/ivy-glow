@@ -1,7 +1,7 @@
 IVY GLOW
 ========
 
-Version 3.3.0
+Version 3.3.1
 
 New in 3.3: Spin, one light in your color turning in every fan.
 
