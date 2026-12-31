@@ -1,9 +1,9 @@
 IVY GLOW
 ========
 
-Version 3.1.0
+Version 3.3.0
 
-New in 3.1: PC Load & Heat: one click makes every part show the same reading.
+New in 3.3: Spin, one light in your color turning in every fan.
 
 The whole IVY Toolbox is included, so this version also has IVY Light, Side
 Monitors and IVY Frost.
