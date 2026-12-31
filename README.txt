@@ -1,7 +1,9 @@
 IVY GLOW
 ========
 
-Version 3.5.0
+Version 3.6.0
+
+New in 3.6: IVY Gear, the mouse can take the colors of the PC lights.
 
 New in 3.5: IVY Halo, the LED strip in the room, from the PC (Bluetooth).
 
