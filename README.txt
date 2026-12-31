@@ -1,7 +1,9 @@
 IVY GLOW
 ========
 
-Version 3.4.1
+Version 3.5.0
+
+New in 3.5: IVY Halo, the LED strip in the room, from the PC (Bluetooth).
 
 New in 3.3: Spin, one light in your color turning in every fan.
 
@@ -23,7 +25,7 @@ It takes the place of SignalRGB and uses far less processor and memory.
   - processor and graphics card load and temperature, one color per part
   - Alt+C: the screen's colors on the strip, the PC and the side monitors
 
-IVY Glow is a part of IVY Toolbox. The four apps are one program with one
+IVY Glow is a part of IVY Toolbox. The apps are one program with one
 home screen. This project has the whole program, so it can be built and
 installed on its own.
 
